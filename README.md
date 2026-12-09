@@ -1,7 +1,8 @@
-# MLflow → Triton
+# mlflow-triton: MLflow Plugin for NVIDIA Triton Inference Server
 
-**Log trained models to MLflow with portable Triton serving files.**
+**Log trained models to MLflow with portable NVIDIA Triton Inference Server model repositories.**
 
+[![PyPI](https://img.shields.io/pypi/v/mlflow-triton.svg)](https://pypi.org/project/mlflow-triton/)
 [![CI](https://github.com/ai-lab-tech/mlflow-plugin/actions/workflows/mlflow-plugin-ci.yml/badge.svg)](https://github.com/ai-lab-tech/mlflow-plugin/actions/workflows/mlflow-plugin-ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](packages/mlflow-triton/pyproject.toml)
@@ -12,9 +13,12 @@
 [Deployment integration](packages/mlflow-triton-control/README.md) ·
 [Contributing](CONTRIBUTING.md)
 
-Pass a trained scikit-learn, PyTorch or Hugging Face Transformers model and an
-example prediction input. The library saves the MLflow model and generates
-Triton configuration, serving code, model assets and an example request.
+`mlflow-triton` is an open-source MLflow plugin and Python library for
+NVIDIA Triton Inference Server. Pass a trained scikit-learn, PyTorch, or
+Hugging Face Transformers model and an example prediction input: the plugin
+saves the native MLflow model and generates Triton configuration (`config.pbtxt`),
+Python backend serving code (`model.py`), per-version `requirements.txt`, model
+assets, and a ready-to-send HTTP inference request.
 
 > Intended for demos and proofs of concept. Before production use, an ML engineer
 > must review, validate and optimize the generated serving implementation.

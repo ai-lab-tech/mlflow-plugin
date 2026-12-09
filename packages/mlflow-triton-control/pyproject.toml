@@ -5,7 +5,30 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mlflow-triton-control"
 version = "0.4.3"
-description = "Optional MLflow deployment integration for Triton Control"
+description = "MLflow deployment plugin (mlflow deployments) for NVIDIA Triton Inference Server via Triton Control"
+keywords = [
+    "mlflow",
+    "mlflow-plugin",
+    "mlflow-deployments",
+    "triton",
+    "nvidia-triton",
+    "triton-inference-server",
+    "triton-control",
+    "kubernetes",
+    "model-serving",
+    "mlops",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: System :: Distributed Computing",
+]
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"

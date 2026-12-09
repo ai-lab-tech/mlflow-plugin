@@ -1,7 +1,8 @@
-# mlflow-triton
+# mlflow-triton — MLflow Plugin for NVIDIA Triton Inference Server
 
-Log a trained scikit-learn, PyTorch or Hugging Face Transformers model to MLflow
-with the files needed to serve it using NVIDIA Triton.
+Log a trained scikit-learn, PyTorch, or Hugging Face Transformers model to MLflow
+together with a portable NVIDIA Triton Inference Server model repository
+(`config.pbtxt`, `model.py`, per-version `requirements.txt`, and sample HTTP request).
 
 > Intended for demos and proofs of concept. Before production use, an ML engineer
 > must review, validate and optimize the generated serving implementation.
